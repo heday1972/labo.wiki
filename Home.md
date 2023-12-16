@@ -1,1 +1,1 @@
-Welcome to the not-used-now wiki!
+Azure の学習や動作検証をスムーズに行えるようにテンプレートやサンプルコードを置いておくためのリポジトリです
